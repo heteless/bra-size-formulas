@@ -1,0 +1,24 @@
+{
+  "name": "bra-size-formulas",
+  "version": "1.0.0",
+  "description": "Open-source international bra size conversion formulas (US, UK, EU, FR, AU/NZ, JP) and sister-size calculator.",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "bra-size",
+    "apparel-sizing",
+    "sizing-converter",
+    "sister-sizes",
+    "us-uk-eu-fr",
+    "garment-ergonomics"
+  ],
+  "homepage": "https://breastcalculator.com/tools/bra-size-converter/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/heteless/bra-size-formulas.git"
+  },
+  "author": "Breast Calculator Editorial & Apparel Ergonomics Team <support@breastcalculator.com>",
+  "license": "MIT"
+}
