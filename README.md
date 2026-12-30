@@ -29,6 +29,7 @@ console.log(getSisterSizes(34, 'D')); // { current: '34D', sisterDown: '32DD', s
 
 - **US vs. UK divergence:** Both systems match from `AA` through `DD`. Above `DD`, UK sizing progresses `E → F → FF → G → GG → H`, whereas standard US sizing progresses `DDD → G → H → I → J → K`.
 - **EU vs. FR bands:** French band numbers are consistently `+15` above European cm bands (for example, `US 34 = EU 75 = FR 90`).
+- **JP (JIS L 4006) cup shift:** Japanese sizing uses cm bands matching EU, with cup letters shifted `+1` letter above US/EU (`US 34DD = EU 75E = JP 75F`).
 - **Sister-size limits:** Moving one band step (`34D ↔ 32DD`) preserves nominal cup capacity while shifting wire width and strap spacing; jumping two or more steps is generally not recommended for structural support.
 
 ## License
